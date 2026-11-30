@@ -1,0 +1,81 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "What does HTML stand for?",
+      "options": [
+        "Hyper Text Markup Language",
+        "High Tech Modern Language",
+        "Home Tool Markup Language",
+        "Hyperlinks Text Mark Language"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 2,
+      "question": "Which language adds interactivity to web pages?",
+      "options": [
+        "CSS",
+        "JavaScript",
+        "SQL",
+        "XML"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 3,
+      "question": "Which tool runs JavaScript on the server?",
+      "options": [
+        "Node.js",
+        "Bootstrap",
+        "Photoshop",
+        "Git"
+      ],
+      "answer": 0
+    }
+  ],
+  "results": [
+    {
+      "name": "Abhay Kumar",
+      "score": 2,
+      "total": 3,
+      "date": "2026-11-26T14:50:38.297Z"
+    },
+    {
+      "name": "Abhay Kumar",
+      "score": 2,
+      "total": 3,
+      "date": "2026-11-26T14:50:40.282Z"
+    },
+    {
+      "name": "Abhi",
+      "score": 2,
+      "total": 3,
+      "date": "2026-11-26T14:55:47.382Z"
+    },
+    {
+      "name": "Guest",
+      "score": 2,
+      "total": 3,
+      "date": "2026-11-26T15:09:42.855Z"
+    },
+    {
+      "name": "Guest",
+      "score": 2,
+      "total": 3,
+      "date": "2026-11-26T15:09:54.609Z"
+    },
+    {
+      "name": "Anil",
+      "score": 2,
+      "total": 3,
+      "date": "2026-11-29T14:04:01.166Z"
+    },
+    {
+      "name": "Anil",
+      "score": 2,
+      "total": 3,
+      "date": "2026-11-29T14:04:01.693Z"
+    }
+  ]
+}

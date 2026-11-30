@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiz Platform</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h2>Quiz &amp; Learning Platform</h2>
+    <nav><a href="index.html">Quiz</a><a href="admin.html">Admin</a></nav>
+  </header>
+  <main>
+    <div class="card">
+      <label>Your name</label>
+      <input type="text" id="name" placeholder="Enter your name" />
+    </div>
+    <div id="quiz"></div>
+    <button id="submitBtn">Submit Quiz</button>
+    <div class="card" id="resultBox" style="display:none">
+      <div id="result"></div>
+      <button id="retryBtn">Try Again</button>
+      <h3>Your progress</h3>
+      <ul id="history"></ul>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
